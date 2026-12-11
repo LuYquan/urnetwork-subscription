@@ -1,7 +1,7 @@
 # FlClash / Clash Verge 配置 — URnetwork 住宅出口 188.90.122.76
 # 出口：188.90.122.76 | 城市：Utrecht | 运营商：Pool for internet users
 # IPPure 欺诈分：5（isResidential 真）| Scamalytics：1 | ip-api：proxy True / hosting False
-# 测速：Cloudflare 5MB 9.82 Mbps，Cachefly 5MB 9.09 Mbps（2026-12-11 02:17）
+# 测速：Cloudflare 5MB 12.23 Mbps，Cachefly 5MB 9.42 Mbps（2026-12-11 02:41）
 # 导入方式：Clash Verge / FlClash → 导入此订阅链接；或把 proxies 段粘贴进现有配置
 # 注意：server 主机名首段为 auth_token，不要外传此文件
 
@@ -13,8 +13,8 @@ log-level: info
 proxies:
   - name: "URnetwork Utrecht IPPure-5"
     type: http
-    server: 06h65oi49ruec78shs7kie8jmhrf3nd0f9gbmcpu4a07ehvaijjo1qve88.by-us-fmt-5-edge-4.bringyour.com
-    port: 7119
+    server: 06h65u2bh3ieqvu9kbu9pnhrddtal9of6ph7p5cjh6b9ooo0vlpl0g7jg4.by-us-fmt-5-edge-1.bringyour.com
+    port: 7125
     tls: true
     skip-cert-verify: false
 
