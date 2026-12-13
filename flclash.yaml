@@ -13,8 +13,8 @@ log-level: info
 proxies:
   - name: "URnetwork Utrecht IPPure-5"
     type: http
-    server: 06h6pqg6loof9tojs0qv8tfq4aqv5l3c7j7h59mh9r6lt5b1p7ojm3g5hg.by-us-fmt-5-edge-0.bringyour.com
-    port: 7149
+    server: 06H6PVRFLHMLOISNOMTSQCGAK8BK9CKKKOL37TACJBV0HAKBBCE1MJN40C.by-us-fmt-5-edge-3.bringyour.com
+    port: 7131
     tls: true
     skip-cert-verify: false
 
