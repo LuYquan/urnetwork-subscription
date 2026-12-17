@@ -23,8 +23,10 @@ proxies:
     auth: SHA1
     username: vpn
     password: vpn
-    udp: true
+    udp: false
     handshake-timeout: 30
+    remote-dns-resolve: true
+    dns: [8.8.8.8, 1.1.1.1]
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -113,8 +115,10 @@ proxies:
     auth: SHA1
     username: vpn
     password: vpn
-    udp: true
+    udp: false
     handshake-timeout: 30
+    remote-dns-resolve: true
+    dns: [8.8.8.8, 1.1.1.1]
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -203,8 +207,10 @@ proxies:
     auth: SHA1
     username: vpn
     password: vpn
-    udp: true
+    udp: false
     handshake-timeout: 30
+    remote-dns-resolve: true
+    dns: [8.8.8.8, 1.1.1.1]
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -294,8 +300,10 @@ proxies:
     auth: SHA1
     username: vpn
     password: vpn
-    udp: true
+    udp: false
     handshake-timeout: 30
+    remote-dns-resolve: true
+    dns: [8.8.8.8, 1.1.1.1]
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -386,6 +394,8 @@ proxies:
     password: vpn
     udp: true
     handshake-timeout: 30
+    remote-dns-resolve: true
+    dns: [8.8.8.8, 1.1.1.1]
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -474,8 +484,10 @@ proxies:
     auth: SHA1
     username: vpn
     password: vpn
-    udp: true
+    udp: false
     handshake-timeout: 30
+    remote-dns-resolve: true
+    dns: [8.8.8.8, 1.1.1.1]
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -567,9 +579,9 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "VPNGate JP SoftBank Tokyo Ping0-3"
       - "VPNGate JP OPTAGE Osaka Ping0-6"
       - "VPNGate JP KDDI Tokyo Ping0-6"
+      - "VPNGate JP SoftBank Tokyo Ping0-3"
       - "URnetwork Utrecht IPPure-5"
 
   - name: "US-Pool"
@@ -577,9 +589,9 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
+      - "VPNGate US CincinnatiBell Hamilton Ping0-6"
       - "VPNGate US Charter Moorpark Ping0-3"
       - "VPNGate US Comcast Miami Ping0-4"
-      - "VPNGate US CincinnatiBell Hamilton Ping0-6"
       - "URnetwork Utrecht IPPure-5"
 
 rules:
