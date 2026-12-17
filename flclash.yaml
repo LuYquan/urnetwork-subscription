@@ -5,8 +5,8 @@ log-level: info
 proxies:
 - name: URnetwork Utrecht IPPure-5
   type: http
-  server: 06H85L2JA4O2SGCDJPD21A35LU0M10DDGMP8O4B8660TVH3TRHF9OS635G.by-us-fmt-5-edge-0.bringyour.com
-  port: 7167
+  server: 06H86I9E26LU7A4CR08LHMGP83LV2MHMM7OAF3IEQK15THSN4T5UVRPN20.by-us-fmt-5-edge-7.bringyour.com
+  port: 7143
   tls: true
   skip-cert-verify: false
 - name: VPNGate JP OPTAGE Osaka Ping0-6
@@ -238,9 +238,6 @@ proxies:
   ping: 10
   ping-restart: 120
 proxy-groups:
-# ClashMi iOS: all select, no fallback/url-test health checks
-# (parallel OpenVPN tunnels blow the 5s latency test and load the NE).
-# Tunnels are built on demand only for groups actually used.
 - name: JP-US
   type: select
   proxies:
@@ -273,7 +270,6 @@ proxy-groups:
   - VPNGate JP OPTAGE Osaka Ping0-6
   - VPNGate US RaceTech Ridgecrest Ping0-10
 rules:
-# LAN / private direct
 - DOMAIN-SUFFIX,local,DIRECT
 - DOMAIN-SUFFIX,lan,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
@@ -282,7 +278,6 @@ rules:
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
 - IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
 - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
-# AI services via residential exit (default JP, switch group to US if needed)
 - DOMAIN-SUFFIX,openai.com,AI家宽
 - DOMAIN-SUFFIX,chatgpt.com,AI家宽
 - DOMAIN-SUFFIX,oaistatic.com,AI家宽
@@ -317,14 +312,12 @@ rules:
 - DOMAIN-SUFFIX,githubusercontent.com,AI家宽
 - DOMAIN-SUFFIX,githubassets.com,AI家宽
 - DOMAIN-SUFFIX,github.io,AI家宽
-# Domestic AI / CN services direct
 - DOMAIN-SUFFIX,deepseek.com,DIRECT
 - DOMAIN-SUFFIX,moonshot.ai,DIRECT
 - DOMAIN-SUFFIX,kimi.com,DIRECT
 - DOMAIN-SUFFIX,doubao.com,DIRECT
 - DOMAIN-SUFFIX,qwen.ai,DIRECT
 - DOMAIN-SUFFIX,bigmodel.cn,DIRECT
-# Japan
 - DOMAIN-SUFFIX,jp,日本
 - DOMAIN-SUFFIX,pixiv.net,日本
 - DOMAIN-SUFFIX,pximg.net,日本
@@ -338,7 +331,6 @@ rules:
 - DOMAIN-SUFFIX,nhk.or.jp,日本
 - DOMAIN-SUFFIX,animate.co.jp,日本
 - DOMAIN-SUFFIX,melonbooks.co.jp,日本
-# US streaming / social / shopping
 - DOMAIN-SUFFIX,netflix.com,美国
 - DOMAIN-SUFFIX,nflxvideo.net,美国
 - DOMAIN-SUFFIX,hulu.com,美国
@@ -362,7 +354,6 @@ rules:
 - DOMAIN-SUFFIX,reddit.com,美国
 - DOMAIN-SUFFIX,discord.com,美国
 - DOMAIN-SUFFIX,discord.gg,美国
-# Netherlands / EU
 - DOMAIN-SUFFIX,nl,荷兰
 - DOMAIN-SUFFIX,eu,荷兰
 - DOMAIN-SUFFIX,telegram.org,荷兰
@@ -371,7 +362,6 @@ rules:
 - DOMAIN-SUFFIX,deezer.com,荷兰
 - DOMAIN-SUFFIX,bbc.co.uk,荷兰
 - DOMAIN-SUFFIX,bbc.com,荷兰
-# Domestic direct
 - DOMAIN-SUFFIX,cn,DIRECT
 - DOMAIN-SUFFIX,qq.com,DIRECT
 - DOMAIN-SUFFIX,weixin.qq.com,DIRECT
@@ -399,7 +389,5 @@ rules:
 - DOMAIN-SUFFIX,bytedance.com,DIRECT
 - DOMAIN-SUFFIX,apple.com,DIRECT
 - DOMAIN-SUFFIX,icloud.com,DIRECT
-# GEOIP removed: MMDB download is unreliable/heavy on ClashMi iOS; CN direct via domain rules above
-# Everything else: main select group (default JP residential)
 - MATCH,JP-US
 ipv6: false
