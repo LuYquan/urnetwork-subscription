@@ -630,30 +630,12 @@ proxy-groups:
 - name: JP-US
   type: select
   proxies:
-  - JP-Pool
-  - US-Pool
+  - VPNGate JP OPTAGE Osaka Ping0-6
+  - VPNGate US RaceTech Ridgecrest Ping0-10
+  - VPNGate JP KDDI Tokyo Ping0-6
+  - VPNGate JP SoftBank Tokyo Ping0-3
+  - VPNGate US Metronet Batavia Ping0-15
   - URnetwork Utrecht IPPure-5
   - DIRECT
-- name: JP-Pool
-  type: fallback
-  proxies:
-  - VPNGate JP OPTAGE Osaka Ping0-6
-  - VPNGate JP SoftBank Tokyo Ping0-3
-  - VPNGate JP KDDI Tokyo Ping0-6
-  url: https://www.gstatic.com/generate_204
-  interval: 120
-  timeout: 30000
-  lazy: false
-  max-failed-times: 3
-- name: US-Pool
-  type: fallback
-  proxies:
-  - VPNGate US RaceTech Ridgecrest Ping0-10
-  - VPNGate US Metronet Batavia Ping0-15
-  url: https://www.gstatic.com/generate_204
-  interval: 120
-  timeout: 30000
-  lazy: false
-  max-failed-times: 3
 rules:
 - MATCH,JP-US
